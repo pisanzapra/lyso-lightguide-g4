@@ -13,3 +13,7 @@ Işık kılavuzu (pleksiglas) kalınlığının LYSO/SiPM tabanlı PET dedektör
 - `rehber/`: sunum rehberi ve soru-cevap PDF'leri
 
 Not: ışık verimi hız için gerçeğin %10'una indirildi, SiPM foton algılama verimi yok. Sayılar kalınlıklar arası kıyas içindir.
+
+## Sunum
+Canlı sürüm: https://pisanzapra.github.io/lyso-lightguide-g4/
+(Ok tuşları ile ilerle, `F` tam ekran, `Esc` slayt özeti.)
